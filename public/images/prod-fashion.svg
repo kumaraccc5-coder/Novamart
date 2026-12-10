@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <defs>
+    <linearGradient id="bgf" x1="0" y1="0" x2="800" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F8FAFC"/>
+      <stop offset="1" stop-color="#EEF2F7"/>
+    </linearGradient>
+    <linearGradient id="leather" x1="160" y1="180" x2="620" y2="410" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#E2E8F0"/>
+    </linearGradient>
+    <filter id="shf" x="120" y="390" width="560" height="90" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+  </defs>
+  <rect width="800" height="600" fill="url(#bgf)"/>
+  <ellipse cx="400" cy="438" rx="240" ry="22" fill="#0F172A" opacity="0.14" filter="url(#shf)"/>
+  <!-- Back sneaker -->
+  <g transform="translate(55 -28) rotate(-5 400 300)" opacity="0.88">
+    <path d="M180 345C180 315 215 225 270 218C305 214 335 256 385 268C445 282 545 294 590 330C615 350 612 385 588 394H192C176 394 172 370 180 345Z" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="3"/>
+    <path d="M180 374H604C608 388 598 398 584 398H192C180 398 175 386 180 374Z" fill="#0A192F"/>
+  </g>
+  <!-- Front sneaker -->
+  <g transform="translate(-15 22)">
+    <path d="M168 355C168 312 212 208 272 198C312 192 342 246 402 262C472 280 572 294 618 334C646 358 638 396 610 404H186C166 404 160 382 168 355Z" fill="url(#leather)" stroke="#CBD5E1" stroke-width="3"/>
+    <!-- Navy heel tab -->
+    <path d="M210 232C225 206 250 198 272 198C284 198 294 210 302 224L250 258L210 232Z" fill="#0A192F"/>
+    <!-- Electric blue accent stripe -->
+    <path d="M262 294C320 296 420 318 475 344" stroke="#2563EB" stroke-width="10" stroke-linecap="round"/>
+    <!-- Laces -->
+    <path d="M352 246L392 262M382 266L422 280M414 284L452 296" stroke="#0F172A" stroke-width="7" stroke-linecap="round"/>
+    <!-- Cupsole -->
+    <path d="M166 378H630C636 396 624 412 604 412H186C170 412 160 396 166 378Z" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2.5"/>
+    <path d="M174 402H620C620 410 612 415 600 415H188C178 415 174 410 174 402Z" fill="#0A192F"/>
+  </g>
+</svg>

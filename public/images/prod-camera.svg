@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <defs>
+    <linearGradient id="bgc" x1="0" y1="0" x2="800" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F8FAFC"/>
+      <stop offset="1" stop-color="#EDF2F7"/>
+    </linearGradient>
+    <linearGradient id="bodyc" x1="190" y1="165" x2="600" y2="430" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1E293B"/>
+      <stop offset="1" stop-color="#0A192F"/>
+    </linearGradient>
+    <radialGradient id="glass" cx="0.4" cy="0.35" r="0.65">
+      <stop offset="0" stop-color="#60A5FA"/>
+      <stop offset="0.45" stop-color="#1D4ED8"/>
+      <stop offset="0.8" stop-color="#0F172A"/>
+      <stop offset="1" stop-color="#020617"/>
+    </radialGradient>
+    <filter id="shc" x="150" y="410" width="500" height="90" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="16"/>
+    </filter>
+  </defs>
+  <rect width="800" height="600" fill="url(#bgc)"/>
+  <ellipse cx="400" cy="452" rx="210" ry="20" fill="#0F172A" opacity="0.18" filter="url(#shc)"/>
+  <!-- Top Viewfinder hump -->
+  <path d="M315 162C320 144 334 136 352 136H448C466 136 480 144 485 162L500 185H300L315 162Z" fill="#0F172A" stroke="#334155" stroke-width="2"/>
+  <rect x="372" y="144" width="56" height="8" rx="4" fill="#475569"/>
+  <!-- Dials -->
+  <rect x="232" y="160" width="44" height="18" rx="4" fill="#94A3B8"/>
+  <rect x="524" y="158" width="48" height="20" rx="4" fill="#64748B"/>
+  <circle cx="548" cy="154" r="10" fill="#2563EB"/>
+  <!-- Main camera body -->
+  <rect x="190" y="178" width="420" height="248" rx="26" fill="url(#bodyc)" stroke="#334155" stroke-width="3"/>
+  <!-- Grip leather texture -->
+  <rect x="194" y="190" width="84" height="224" rx="18" fill="#0F172A" stroke="#1E293B" stroke-width="2"/>
+  <!-- Lens barrel outer -->
+  <circle cx="425" cy="306" r="112" fill="#334155" stroke="#94A3B8" stroke-width="4"/>
+  <circle cx="425" cy="306" r="96" fill="#0F172A" stroke="#2563EB" stroke-width="3"/>
+  <circle cx="425" cy="306" r="76" fill="#1E293B"/>
+  <!-- Glass element -->
+  <circle cx="425" cy="306" r="62" fill="url(#glass)"/>
+  <ellipse cx="405" cy="285" rx="20" ry="12" transform="rotate(-25 405 285)" fill="#FFFFFF" opacity="0.35"/>
+  <circle cx="445" cy="326" r="9" fill="#38BDF8" opacity="0.45"/>
+  <!-- Focus indicator dot -->
+  <circle cx="565" cy="212" r="6" fill="#EF4444"/>
+</svg>
